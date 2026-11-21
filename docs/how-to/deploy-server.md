@@ -7,6 +7,40 @@ hardening, and external verification.
 
 ---
 
+---
+
+## 0. Automated Path
+
+`scripts/deploy-reality-server.sh` performs steps 1 through 8 in one idempotent
+run: it verifies the borrowed target, installs the core, tunes the kernel, mints
+the UUID/keypair/`shortId`, renders the config, installs the sandboxed unit, and
+probes the result from an unauthenticated client's point of view.
+
+```sh
+sudo DEST=mirrors.edge.kernel.org ./scripts/deploy-reality-server.sh
+
+# Rehearse without touching the live system: renders into a staging directory,
+# validates the config, and prints each syscall it would have made.
+DRY_RUN=1 DEST=mirrors.edge.kernel.org ./scripts/deploy-reality-server.sh
+```
+
+The remaining sections document what the script does, for the cases where it
+must be run by hand (a different distro, an existing port-443 website, or an
+audit of a deployed host). Two knobs are worth knowing before the first run:
+
+| Variable | Effect |
+| :--- | :--- |
+| `MAX_RTT_MS` | Refuses a `DEST` whose RTT exceeds this (default `15`). Raise it deliberately, never to silence the check. |
+| `LISTEN_PORT` | Inbound port (default `443`). Set `10443` for the shared-443 topology; the borrowed target is still reached on `DEST_PORT`. |
+| `DEST_PORT` | Port used to reach the borrowed site (default `443`). It is independent of `LISTEN_PORT` on purpose: `dest` must name the site's own port, or an unauthenticated probe is relayed to a closed port and the disguise collapses. |
+| `ENABLE_FIREWALL=1` | Installs the nftables baseline. It begins with `flush ruleset`, so it is opt-in and only safe on a host with no rules worth keeping. |
+
+Re-running is safe: the UUID, private key and `shortId` are read back from
+`/etc/xray/config.json`, so distributed clients keep working. `FORCE_REGEN=1`
+mints new ones and invalidates every existing client.
+
+---
+
 ## Prerequisites
 
 - A Linux VPS with a dedicated public IPv4 address running **Debian 12+** or

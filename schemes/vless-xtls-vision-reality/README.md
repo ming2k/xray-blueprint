@@ -134,6 +134,17 @@ Both come from this one directory, so the values that must agree (`id`,
 and validate with `xray run -test` before installing. That suffix is
 git-ignored, so credentials never reach the repository.
 
+The server half of that work is automated, including the `dest` RTT/ALPN gate
+and the key generation:
+
+```sh
+sudo DEST=mirrors.edge.kernel.org ../../scripts/deploy-reality-server.sh
+```
+
+It prints the matching client credentials to `/root/xray-reality-client.txt`
+(mode 0600) and is idempotent — a re-run reuses the deployed UUID and keys. See
+[How to Deploy an Xray Proxy Server on a VPS](../../docs/how-to/deploy-server.md#0-automated-path).
+
 ## 7. Choosing `dest`
 
 1. **Must support TLS 1.3 and HTTP/2** — verify with `curl -Iv https://<domain>`.

@@ -42,6 +42,7 @@ Task-oriented recipes for specific administration and operational needs:
 ### Server VPS Node
 - **[How to Deploy an Xray Proxy Server on a VPS](how-to/deploy-server.md)**
 - **[How to Share Port 443 with an Existing Website](how-to/share-port-443-with-a-website.md)**
+- **[How to Add an HTTPS Web Service to an Existing Xray REALITY VPS](how-to/add-web-service-to-xray-reality-vps.md)**
 - **[How to Set Up VLESS + Vision + TLS with Web Fallback](how-to/setup-tls-fallback.md)**: (Legacy / Corporate Profile; requires self-owned domain and CA certificate).
 
 ---

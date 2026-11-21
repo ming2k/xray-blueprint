@@ -22,6 +22,7 @@ Task-oriented recipes for operators and system administrators. Each guide assume
 | :--- | :--- |
 | **[Deploy an Xray Proxy Server on a VPS](deploy-server.md)** | VPS egress node provisioning, unprivileged sandboxing, BBR tuning, and nftables firewall. |
 | **[Share Port 443 with an Existing Website](share-port-443-with-a-website.md)** | Layer-4 SNI demultiplexer for hosts that already terminate TLS for real sites on 443. |
+| **[Add an HTTPS Web Service to an Existing Xray REALITY VPS](add-web-service-to-xray-reality-vps.md)** | Zero-downtime SNI split, `acme.sh`, `PROXY protocol`, and Nginx/SPA pitfalls when adding a web app to an Xray VPS. |
 | **[Set Up VLESS + Vision + TLS with Web Fallback](setup-tls-fallback.md)** | Automated ACME Let's Encrypt certificates and Nginx/Caddy reverse proxy disguise site. |
 
 ---

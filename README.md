@@ -122,6 +122,15 @@ it cleanly removes all tables, routes, and rules, restoring direct networking.
 
 ### On the server (VPS egress node)
 
+Two paths. The script in [`scripts/deploy-reality-server.sh`](scripts/deploy-reality-server.sh)
+does everything below in one idempotent run — see
+[How to Deploy an Xray Proxy Server on a VPS](docs/how-to/deploy-server.md) —
+and the manual sequence stays available for audits and non-Debian hosts.
+
+```sh
+sudo DEST=mirrors.edge.kernel.org ./scripts/deploy-reality-server.sh
+```
+
 ```sh
 SCHEME=./schemes/vless-xtls-vision-reality   # the same scheme as the client
 
