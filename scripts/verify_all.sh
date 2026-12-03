@@ -1,5 +1,5 @@
 #!/bin/sh
-# Authoritative workspace verification suite for xray-matrix.
+# Authoritative workspace verification suite for xray-blueprint.
 # Enforces zero broken links, zero audience firewall violations,
 # zero dangling ADR citations, and secret-free template hygiene.
 

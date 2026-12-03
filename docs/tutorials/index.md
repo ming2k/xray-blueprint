@@ -1,6 +1,6 @@
 # Tutorials
 
-Step-by-step learning guides that take you from a clean machine to a fully functional **xray-matrix** deployment. Start here if you are new to this repository.
+Step-by-step learning guides that take you from a clean machine to a fully functional **xray-blueprint** deployment. Start here if you are new to this repository.
 
 ---
 

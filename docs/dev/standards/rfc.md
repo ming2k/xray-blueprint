@@ -1,6 +1,6 @@
 # Request for Comments (RFC) Standards
 
-This document defines the process for authoring, reviewing, and ratifying Request for Comments (RFC) proposals in `xray-matrix`.
+This document defines the process for authoring, reviewing, and ratifying Request for Comments (RFC) proposals in `xray-blueprint`.
 
 ---
 

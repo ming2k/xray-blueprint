@@ -1,6 +1,6 @@
 # Explanation & Architectural Deep Dives
 
-Discursive documentation explaining how and why `xray-matrix` is built the way it is. Read these to understand networking models, cryptographic guarantees, and trade-offs.
+Discursive documentation explaining how and why `xray-blueprint` is built the way it is. Read these to understand networking models, cryptographic guarantees, and trade-offs.
 
 ---
 

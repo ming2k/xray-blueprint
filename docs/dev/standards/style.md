@@ -1,6 +1,6 @@
 # Documentation Style & Hyperlink Standards
 
-This document specifies the style guide, markdown conventions, and hyperlink standards for all documentation in `xray-matrix`.
+This document specifies the style guide, markdown conventions, and hyperlink standards for all documentation in `xray-blueprint`.
 
 ---
 

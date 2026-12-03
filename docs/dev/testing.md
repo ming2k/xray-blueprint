@@ -1,6 +1,6 @@
 # Testing & Verification Runbook
 
-This runbook documents the automated checks, configuration validation procedures, and diagnostic tools used to verify changes in `xray-matrix`.
+This runbook documents the automated checks, configuration validation procedures, and diagnostic tools used to verify changes in `xray-blueprint`.
 
 ---
 

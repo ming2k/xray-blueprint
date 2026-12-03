@@ -1,6 +1,6 @@
 # Incident Postmortem Standards
 
-This document establishes the blameless postmortem standard, timeline reconstruction methodology, and defense-in-depth analysis for security and availability incidents in `xray-matrix`.
+This document establishes the blameless postmortem standard, timeline reconstruction methodology, and defense-in-depth analysis for security and availability incidents in `xray-blueprint`.
 
 ---
 

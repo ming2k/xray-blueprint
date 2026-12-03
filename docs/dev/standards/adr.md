@@ -1,6 +1,6 @@
 # Architectural Decision Records (ADR) Standards
 
-This document establishes the qualification criteria, lifecycle progression, frontmatter schema, and canonical template for Architectural Decision Records (ADRs) in `xray-matrix`.
+This document establishes the qualification criteria, lifecycle progression, frontmatter schema, and canonical template for Architectural Decision Records (ADRs) in `xray-blueprint`.
 
 ---
 

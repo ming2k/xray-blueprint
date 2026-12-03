@@ -1,8 +1,8 @@
 # Documentation
 
-Welcome to the **xray-matrix** documentation.
+Welcome to the **xray-blueprint** documentation.
 
-`xray-matrix` provides a hardened, transparent proxy architecture for modern Linux workstations, routers, and server egress nodes. The documentation is organized according to the **Diátaxis** framework across four distinct quadrants.
+`xray-blueprint` provides a hardened, transparent proxy architecture for modern Linux workstations, routers, and server egress nodes. The documentation is organized according to the **Diátaxis** framework across four distinct quadrants.
 
 ---
 

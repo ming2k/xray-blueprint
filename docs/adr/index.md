@@ -1,6 +1,6 @@
 # Architectural Decision Records (ADR)
 
-This registry records the authoritative architectural decisions, non-negotiable system invariants, and historical trade-offs for `xray-matrix`.
+This registry records the authoritative architectural decisions, non-negotiable system invariants, and historical trade-offs for `xray-blueprint`.
 
 Every record is evaluated against the 3-Question Test defined in [ADR Standards](../dev/standards/adr.md) and maintained in-place with YAML frontmatter.
 

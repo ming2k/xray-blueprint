@@ -1,6 +1,6 @@
 # Documentation Taxonomy & Layout
 
-This document defines the organization, scope boundaries, and classification of all documentation assets in the `xray-matrix` repository.
+This document defines the organization, scope boundaries, and classification of all documentation assets in the `xray-blueprint` repository.
 
 ---
 
@@ -30,7 +30,7 @@ WORKING   │  (Information-Oriented) │  (Understanding-Orient) │
 
 ## 2. Scope Boundaries (Public vs. Internal Firewall)
 
-To maintain clarity for users while preserving thorough internal documentation for core maintainers, `xray-matrix` enforces a strict audience firewall:
+To maintain clarity for users while preserving thorough internal documentation for core maintainers, `xray-blueprint` enforces a strict audience firewall:
 
 ```text
 ┌─────────────────────────────────────────────────────────────┐

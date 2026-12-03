@@ -1,6 +1,6 @@
 # Contributor & Maintainer Documentation
 
-This directory contains internal documentation for developers, system maintainers, and automation agents contributing to `xray-matrix`. 
+This directory contains internal documentation for developers, system maintainers, and automation agents contributing to `xray-blueprint`. 
 
 Public user-facing documentation lives under `docs/tutorials/`, `docs/how-to/`, `docs/reference/`, and `docs/explanation/`; per the [Taxonomy Standard](standards/taxonomy.md), public documents must never link into this directory.
 
